@@ -1,1 +1,0 @@
-[testgif](https://gist.github.com/brooksandrew/1f3a2ce56a3ac0ea0ac2213bccb57e99/raw/826835ef7829d727251e28337fb541568233952c/sleeping_giant_cpp_route_animation_using_graphviz.gif)
