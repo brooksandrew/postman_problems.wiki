@@ -18,20 +18,20 @@
 
     `.pypirc` is configured in `$HOME` to point to proper URL
 
-    ```
-    python setup.py sdist upload -r pypi
-    ```
+```
+python setup.py sdist upload -r pypi
+```
 
 ## Downloading from PyPI
 
 Simple (base) install
 
-    ```
-    pip install postman_problems
-    ```
+```
+pip install postman_problems
+```
 
 Full install w viz and test dependencies
 
-    ```
-    pip install postman_problems[viz,test]
-    ```
+```
+pip install postman_problems[viz,test]
+```
