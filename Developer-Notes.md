@@ -16,7 +16,7 @@
 
 ## Uploading to PyPI
 
-    `.pypirc` is configured in `$HOME` to point to proper URL
+`.pypirc` is configured in `$HOME` to point to proper URL
 
 ```
 python setup.py sdist upload -r pypi
