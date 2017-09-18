@@ -15,3 +15,16 @@
 
 
 ## Uploading to PyPI
+
+## Downloading from PyPI
+
+Simple (base) install
+
+    ```
+    pip install postman_problems
+    ```
+
+Full install w viz and test dependencies
+    ```
+    pip install postman_problems[viz,test]
+    ```
