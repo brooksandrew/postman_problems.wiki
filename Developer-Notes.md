@@ -1,7 +1,17 @@
-### Testing on PyPI:
+## Testing on PyPI:
 
-To install the extras needed for viz and running tests, I had good luck with:
+1. Upload
 
-```
-pip install --extra-index-url https://testpypi.python.org/pypi postman_problems[viz,test]
-```
+    ```
+    python setup.py sdist upload -r pypitest
+    ```
+
+
+2. Test Install.  To grab the extras needed for viz and running tests, I used:
+
+    ```
+    pip install --extra-index-url https://testpypi.python.org/pypi postman_problems[viz,test]
+    ```
+
+
+## Uploading to PyPI
