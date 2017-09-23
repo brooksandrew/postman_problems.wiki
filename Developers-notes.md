@@ -13,6 +13,8 @@
     pip install --extra-index-url https://testpypi.python.org/pypi postman_problems[viz,test]
     ```
 
+NOTE: to avoid a `Upload failed (400): File already exists.` error, the release tag in `setup.py` must be changed.  Overwrites or removals of existing release tags appear to not be possible.
+
 
 ## Uploading to PyPI
 
