@@ -4,6 +4,7 @@
   https://books.google.com/books?id=6mZgBgAAQBAJ&printsec=frontcover#v=onepage&q&f=false
 
 * **Integer Programming and Network Models**  
+  P 352.  Good description of basic approach for fredrickson's approximation.
 https://books.google.com/books?id=TBfpCAAAQBAJ&pg=PA352&lpg=PA352&dq=fredrickson+rural+postman+algorithm&source=bl&ots=hJ7LADPypv&sig=7vqY0_KHuFLDVToLydq5FC6R5dU&hl=en&sa=X&ved=0ahUKEwj0pbfFuL7WAhWEDsAKHbboC2AQ6AEIRjAD#v=onepage&q=fredrickson%20rural%20postman%20algorithm&f=false
 
 ### Articles
