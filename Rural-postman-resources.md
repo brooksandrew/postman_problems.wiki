@@ -6,3 +6,6 @@
 
 * Efficient heuristics for the Rural Postman Problem (2004, GW Groves∗ JH van Vuuren)  
   http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.96.3656&rep=rep1&type=pdf
+
+*  On the Rural Postman Problem: Tight Bounds and Efficient Heuristics Based on a New Formulation (Elena Fernández)  
+https://pdfs.semanticscholar.org/6547/b0fedeceb7051b1be3acc7c626e6b60c9f7b.pdf
