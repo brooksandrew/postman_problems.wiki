@@ -1,5 +1,12 @@
+### Books
+
 * **Arc Routing: Problems, Methods, and Applications (Laporte, Corberán)** . 
   https://books.google.com/books?id=6mZgBgAAQBAJ&printsec=frontcover#v=onepage&q&f=false
+
+* **Integer Programming and Network Models**  
+https://books.google.com/books?id=TBfpCAAAQBAJ&pg=PA352&lpg=PA352&dq=fredrickson+rural+postman+algorithm&source=bl&ots=hJ7LADPypv&sig=7vqY0_KHuFLDVToLydq5FC6R5dU&hl=en&sa=X&ved=0ahUKEwj0pbfFuL7WAhWEDsAKHbboC2AQ6AEIRjAD#v=onepage&q=fredrickson%20rural%20postman%20algorithm&f=false
+
+### Articles
 
 * **Arc Routing Problems, Part II: The Rural Postman Problem (H. A. Eiselt, Michel Gendreau, Gilbert Laporte)**
   http://pubsonline.informs.org/doi/pdf/10.1287/opre.43.3.399?legid=opres%3B43%2F3%2F399&cited-by=yes&
