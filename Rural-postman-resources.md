@@ -1,4 +1,4 @@
-* **Arc Routing: Problems, Methods, and Applications (Laporte, Corberán):  **
+* **Arc Routing: Problems, Methods, and Applications (Laporte, Corberán)** . 
   https://books.google.com/books?id=6mZgBgAAQBAJ&printsec=frontcover#v=onepage&q&f=false
 
 * **Arc Routing Problems, Part II: The Rural Postman Problem (H. A. Eiselt, Michel Gendreau, Gilbert Laporte)**
