@@ -1,3 +1,5 @@
+_jotting down notes for a possible application of the RPP/CPP package_
+
 ### Idea
 
 Apply RPP/CPP on a network representing a map of DC where roads are edges and nodes are the end points of roads.
