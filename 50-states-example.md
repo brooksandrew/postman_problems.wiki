@@ -19,3 +19,4 @@ Objective: cover all 50 avenues named after the states.
 - DC roads geojson (complete street lat/long... but no names grrr ) : http://opendata.dc.gov/datasets?q=roads
 - Download OSM data using boundingbox using overpass API (works): http://www.overpass-api.de/query_form.html
 - Download 400MB DC OSM here: http://download.geofabrik.de/north-america.html
+- Map: DC State streets: https://ggwash.org/view/2530/washingtons-systemic-streets
