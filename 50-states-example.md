@@ -20,3 +20,4 @@ Objective: cover all 50 avenues named after the states.
 - Download OSM data using boundingbox using overpass API (works): http://www.overpass-api.de/query_form.html
 - Download 400MB DC OSM here: http://download.geofabrik.de/north-america.html
 - Map: DC State streets: https://ggwash.org/view/2530/washingtons-systemic-streets
+- Creating route planner for road network in networkx: http://ipython-books.github.io/featured-03/
