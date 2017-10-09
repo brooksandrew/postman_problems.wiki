@@ -17,3 +17,4 @@ Objective: cover all 50 avenues named after the states.
 
 - Finnish post parsing street level geojson: https://dataist.wordpress.com/2011/11/25/tutorial-how-to-extract-street-coordinates-from-open-street-map-geodata/ 
 - DC roads geojson (complete street lat/long... but no names grrr ) : http://opendata.dc.gov/datasets?q=roads
+- Download OSM data using boundingbox using overpass API (works): http://www.overpass-api.de/query_form.html
