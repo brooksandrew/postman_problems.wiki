@@ -21,3 +21,4 @@ Objective: cover all 50 avenues named after the states.
 - Download 400MB DC OSM here: http://download.geofabrik.de/north-america.html
 - Map: DC State streets: https://ggwash.org/view/2530/washingtons-systemic-streets
 - Creating route planner for road network in networkx: http://ipython-books.github.io/featured-03/
+- Handling parallel divided roads (same road): https://help.openstreetmap.org/questions/43654/finding-and-merging-parallel-ways-that-are-part-of-the-same-street-in-osm-file 
