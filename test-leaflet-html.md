@@ -1,3 +1,5 @@
+ok
+
 <head>
   <link rel="stylesheet" href="http://cdn.leafletjs.com/leaflet-0.7.1/leaflet.css" />
   <script src="http://cdn.leafletjs.com/leaflet-0.7.1/leaflet.js"></script>
